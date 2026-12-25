@@ -30,7 +30,7 @@ Icarus Verilog, GTKWave, Python 3, Yosys, LibreLane (Nix), KLayout, WSL2 Ubuntu.
 - Flow runtime: about 39 minutes on a laptop
 - Instance count 255,591 and instance area about 0.97 mm2, including tap and filler cells added by the flow
 - Estimated total power about 12.5 mW (default switching activity, not measured)
-- Layout viewed in KLayout: see `array4x4_layout_picture` in the screenshots folder
+- Layout viewed in KLayout: see `array4x4_layout_picture.png` in this repository
 
 ## Timing
 - Typical corner (25 C, 1.8 V): setup slack +7.5 ns, hold clean
@@ -39,7 +39,7 @@ Icarus Verilog, GTKWave, Python 3, Yosys, LibreLane (Nix), KLayout, WSL2 Ubuntu.
 - So 50 MHz is met at typical conditions but not closed in the slowest corner. Next step: relax the clock to about 22 ns, or pipeline the multiplier.
 
 ## Screenshots
-See the `screenshots` folder.
+See the png and webp pictures in this repository.
 
 ## How to run the simulation
 Compile with iverilog (use -g2012 for the 4x4 files), run with vvp, and view waves with GTKWave.
